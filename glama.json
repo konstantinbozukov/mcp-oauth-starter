@@ -1,0 +1,11 @@
+{
+  "name": "mcp-oauth-starter",
+  "description": "Remote MCP server starter with OAuth 2.1, per-user token isolation, directory pre-flight, and GitHub demo upstream.",
+  "homepage": "https://github.com/konstantinbozukov/mcp-oauth-starter",
+  "license": "MIT",
+  "mcp": {
+    "transport": "streamable-http",
+    "url": "https://YOUR-WORKER.example.com/mcp",
+    "auth": "oauth2"
+  }
+}

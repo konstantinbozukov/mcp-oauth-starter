@@ -1,0 +1,21 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "mcp-oauth-starter-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-11-28",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "AUTH_SERVER_URL": "http://127.0.0.1:8787",
+    "MCP_SERVER_URL": "http://127.0.0.1:8788/mcp",
+    "RATE_LIMIT_PER_MINUTE": "60"
+  },
+  "services": [
+    {
+      "binding": "AUTH_SERVER",
+      "service": "mcp-oauth-starter-auth"
+    }
+  ],
+  "dev": {
+    "port": 8788
+  }
+}

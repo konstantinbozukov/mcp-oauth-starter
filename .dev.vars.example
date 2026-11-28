@@ -1,0 +1,11 @@
+# Copy to auth-server/.dev.vars and mcp-server/.dev.vars for local `wrangler dev`.
+# Never commit real values.
+
+# auth-server (required)
+GITHUB_CLIENT_ID=your-github-oauth-app-client-id
+GITHUB_CLIENT_SECRET=your-github-oauth-app-client-secret
+
+# Optional overrides (wrangler.jsonc vars are defaults)
+# ISSUER=http://127.0.0.1:8787
+# MCP_SERVER_URL=http://127.0.0.1:8788/mcp
+# RATE_LIMIT_PER_MINUTE=60
