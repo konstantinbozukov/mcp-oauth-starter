@@ -1,0 +1,25 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "mcp-oauth-starter-auth",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-11-28",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "vars": {
+    "ISSUER": "http://127.0.0.1:8787",
+    "MCP_SERVER_URL": "http://127.0.0.1:8788/mcp",
+    "GITHUB_UPSTREAM_SCOPES": "read:user repo"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "OAUTH_KV",
+      "id": "REPLACE_WITH_KV_NAMESPACE_ID",
+      "preview_id": "REPLACE_WITH_PREVIEW_KV_ID"
+    }
+  ],
+  "dev": {
+    "port": 8787
+  }
+  // Secrets (never commit values):
+  //   npx wrangler secret put GITHUB_CLIENT_ID
+  //   npx wrangler secret put GITHUB_CLIENT_SECRET
+}
