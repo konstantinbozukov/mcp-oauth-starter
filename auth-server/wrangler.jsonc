@@ -5,15 +5,15 @@
   "compatibility_date": "2025-11-28",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "vars": {
-    "ISSUER": "http://127.0.0.1:8787",
-    "MCP_SERVER_URL": "http://127.0.0.1:8788/mcp",
+    "ISSUER": "https://mcp-oauth-starter-auth.edge-report.workers.dev",
+    "MCP_SERVER_URL": "https://mcp-oauth-starter-mcp.edge-report.workers.dev/mcp",
     "GITHUB_UPSTREAM_SCOPES": "read:user repo"
   },
   "kv_namespaces": [
     {
       "binding": "OAUTH_KV",
-      "id": "REPLACE_WITH_KV_NAMESPACE_ID",
-      "preview_id": "REPLACE_WITH_PREVIEW_KV_ID"
+      "id": "81704c892a09472d9867adc4f9217135",
+      "preview_id": "80533fe1e004465ebe70d5051140ea97"
     }
   ],
   "dev": {
