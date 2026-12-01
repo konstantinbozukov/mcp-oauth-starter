@@ -5,8 +5,8 @@
   "compatibility_date": "2025-11-28",
   "compatibility_flags": ["nodejs_compat"],
   "vars": {
-    "AUTH_SERVER_URL": "http://127.0.0.1:8787",
-    "MCP_SERVER_URL": "http://127.0.0.1:8788/mcp",
+    "AUTH_SERVER_URL": "https://mcp-oauth-starter-auth.edge-report.workers.dev",
+    "MCP_SERVER_URL": "https://mcp-oauth-starter-mcp.edge-report.workers.dev/mcp",
     "RATE_LIMIT_PER_MINUTE": "60"
   },
   "services": [
